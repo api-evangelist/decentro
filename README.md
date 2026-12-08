@@ -72,23 +72,31 @@ Decentro is a banking-as-a-service platform that provides businesses with seamle
 
 Everything profiled for Decentro is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/decentro/](https://apis.io/providers/decentro/)** — or go straight to one of the APIs or properties below.
 
-### APIs (11)
+### APIs (13)
 
 - [Decentro KYC & Onboarding API](https://apis.io/apis/decentro/kyc-api/) — Identity verification, customer onboarding, DigiLocker integration, Aadhaar OTP, document classification, and face match.
 - [Decentro Virtual Accounts API](https://apis.io/apis/decentro/virtual-accounts-api/) — Create and manage virtual bank accounts, balances, statements, and remitter whitelisting for collections and reconciliation.
 - [Decentro Accounts API](https://apis.io/apis/decentro/decentro-accounts-api/) — The Accounts API from Decentro — 2 operation(s) for accounts.
-- [Decentro Collections API](https://apis.io/apis/decentro/decentro-collections-api/) — The Collections API from Decentro — 2 operation(s) for collections.
 - [Decentro Forensics API](https://apis.io/apis/decentro/decentro-forensics-api/) — The Forensics API from Decentro — 2 operation(s) for forensics.
 - [Decentro Journals API](https://apis.io/apis/decentro/decentro-journals-api/) — The Journals API from Decentro — 1 operation(s) for journals.
-- [Decentro Mandates API](https://apis.io/apis/decentro/decentro-mandates-api/) — The Mandates API from Decentro — 2 operation(s) for mandates.
-- [Decentro Payouts API](https://apis.io/apis/decentro/decentro-payouts-api/) — The Payouts API from Decentro — 2 operation(s) for payouts.
-- [Decentro Settlements API](https://apis.io/apis/decentro/decentro-settlements-api/) — The Settlements API from Decentro — 1 operation(s) for settlements.
 - [Decentro Transactions API](https://apis.io/apis/decentro/decentro-transactions-api/) — The Transactions API from Decentro — 1 operation(s) for transactions.
 - [Decentro Verification API](https://apis.io/apis/decentro/decentro-verification-api/) — The Verification API from Decentro — 1 operation(s) for verification.
+- [Decentro Auth API](https://apis.io/apis/decentro/decentro-auth-api/) — The Auth API from Decentro — 1 operation(s) for auth.
+- [Decentro Banking API](https://apis.io/apis/decentro/decentro-banking-api/) — The Banking API from Decentro — 11 operation(s) for banking.
+- [Decentro Decentro API](https://apis.io/apis/decentro/decentro-decentro-api/) — The Decentro API from Decentro — 2 operation(s) for decentro.
+- [Decentro Deposit Simulation API](https://apis.io/apis/decentro/decentro-deposit-simulation-api/) — The Deposit Simulation API from Decentro — 1 operation(s) for deposit simulation.
+- [Decentro Payments API](https://apis.io/apis/decentro/decentro-payments-api/) — The Payments API from Decentro — 29 operation(s) for payments.
+- [Decentro Collections API](https://apis.io/apis/decentro/decentro-collections-api/) — The Collections API from Decentro — 5 operation(s) for collections.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Decentro Webhooks](https://apis.io/asyncapis/decentro/decentro-webhooks/)
 
 #### Agentic access (1)
 
@@ -133,12 +141,13 @@ Postman and Open Collection request collections.
 - [Decentro KYC & Onboarding Accounts Verification API](https://apis.io/collections/decentro/open-decentro-verification-api/)
 - [Decentro KYC & Onboarding Accounts Virtual Accounts API](https://apis.io/collections/decentro/open-decentro-virtual-accounts-api/)
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Decentro — jsonschema rules](https://apis.io/rules/decentro/decentro-jsonschema-spectral-rules/)
 - [Decentro — payments api rules](https://apis.io/rules/decentro/decentro-payments-api-rules/)
+- [Decentro API Rules](https://apis.io/rules/decentro/decentro-rules/)
 
 #### Security (2)
 
@@ -170,24 +179,27 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://decentro.tech/)
-- [Pricing](https://decentro.tech/pricing/)
+- [Getting started](https://docs.decentro.tech/docs/kyc-and-onboarding-overview-and-guide)
+- [Sign up](https://decentro.tech/signup)
+- [Support](https://decentro.tech/help)
 - [Blog](https://decentro.tech/blog/)
+- [Privacy policy](https://decentro.tech/privacy)
 - [GitHub](https://github.com/decentro-in)
 
 ## API Evangelist rating
 
-**Kin Score 31.0** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 34.8** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 51.7 |
+| Contract quality | 60.8 |
 | Contract governance | 27.3 |
-| Operational transparency | 7.9 |
-| Developer ergonomics | 35.7 |
-| Access clarity | 5.3 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 40.5 |
+| Access clarity | 10.6 |
 
-**Agent readiness 19.6** — agent-aware
+**Agent readiness 22.5** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -198,7 +210,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -210,8 +222,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 13.4** — Banking & Open Finance
+**Regulatory alignment 8.7** — Banking & Open Finance
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/decentro/](https://apis.io/providers/decentro/).
 
