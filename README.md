@@ -104,11 +104,17 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Decentro Agentic Access](https://apis.io/agentic-access/decentro/decentro-agentic-access/)
 
-#### JSON Schema (2)
+#### JSON Schema (8)
 
 The data models the API reads and writes.
 
+- [GeneratePaymentLinkRequest](https://apis.io/schemas/decentro/decentro-generate-payment-link-request/)
+- [GeneratePaymentLinkResponse](https://apis.io/schemas/decentro/decentro-generate-payment-link-response/)
+- [IssueCollectRequestRequest](https://apis.io/schemas/decentro/decentro-issue-collect-request-request/)
+- [IssueCollectRequestResponse](https://apis.io/schemas/decentro/decentro-issue-collect-request-response/)
+- [IssueUpiRefundResponse](https://apis.io/schemas/decentro/decentro-issue-upi-refund-response/)
 - [Decentro Payout](https://apis.io/schemas/decentro/decentro-payout/)
+- [ValidateUpiHandleResponse](https://apis.io/schemas/decentro/decentro-validate-upi-handle-response/)
 - [Decentro Virtual Account](https://apis.io/schemas/decentro/decentro-virtual-account/)
 
 #### JSON-LD (1)
